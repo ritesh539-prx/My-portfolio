@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap');
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+*{
+   font-family: "Source Sans 3", sans-serif;
+  font-weight:500;
+}
+
+@theme{
+  --color-primary: #0EE87F;
+}
